@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessories - NovaCart</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    .category-page{
+      padding:80px 8%;
+    }
+
+    .products-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(50px,1fr));
+      gap:30px;
+    }
+    nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:0px;
+}
+
+.logo{
+  font-size:2rem;
+  font-weight:700;
+  color:#6c63ff;
+}
+
+.logo span{
+  color:#ff6584;
+}
+
+.cart-btn{
+    margin-top: 20px;
+    margin-right: 10px;
+  padding:10px 18px;
+  border:none;
+  border-radius:30px;
+  background:#6c63ff;
+  color:white;
+  cursor:pointer;
+  font-weight:600;
+}
+
+  </style>
+
+</head>
+<body>
+<nav>
+
+  <div class="logo">
+    Harish<span>Cart</span>
+  </div>
+
+  <button class="cart-btn">
+    🛒 Cart (<span id="cart-count">0</span>)
+  </button>
+
+</nav>
+<section class="category-page">
+
+<h1 style="text-align:center;margin-bottom:50px;color:#6c63ff;">
+Accessories Collection
+</h1>
+
+<div class="products-grid">
+
+  <div class="product-card">
+    <img src="https://images.meesho.com/images/products/566650698/345fm_512.webp?width=512">
+    <div class="product-info">
+      <h3>Sunglasses</h3>
+      <div class="price">₹799</div>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <img src="https://orsga.in/cdn/shop/files/9126GoldSilverBlack-4.jpg?v=1716385623&width=1946">
+      <h3>Watch</h3>
+      <div class="price">₹4,999</div>
+      <button class="add-cart">Add to Cart</button>
+    </div>
+  </div>
+
+</div>
+
+</section>
+<div class="toast" id="toast">
+  Product Added To Cart!
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
